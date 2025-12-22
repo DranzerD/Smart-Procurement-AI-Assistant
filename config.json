@@ -1,0 +1,25 @@
+{
+  "model": {
+    "random_forest_estimators": 300,
+    "decision_tree_max_depth": 4,
+    "test_size": 0.2,
+    "random_state": 42,
+    "class_weight": "balanced"
+  },
+  "data": {
+    "feature_columns": [
+      "Cost_Index",
+      "Quality_Score",
+      "Delivery_Reliability",
+      "ESG_Score",
+      "Financial_Stability"
+    ],
+    "target_column": "Overall_Risk",
+    "stratify_split": true
+  },
+  "visualization": {
+    "dpi": 200,
+    "color_palette": "viridis",
+    "heatmap_cmap": "Blues"
+  }
+}
